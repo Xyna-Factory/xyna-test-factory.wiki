@@ -6,6 +6,17 @@ The Test Factory is an optional part of the [Xyna Modeller](https://github.com/G
 The Xyna Test Factory is part of the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna-modeller) repository and integrated into it as a submodule.
 
 ### Code Explanation
+| Folder | Explanation |
+| ------------- | ------------- |
+| counters| | 
+| locale | | 
+| project-details| | 
+| shared| | 
+| test-case-chains| | 
+| test-cases| | 
+| test-data| |
+| test-reports| |  
+| usermenu| | 
 
 ### Further Information
 * [Xyna Test Factory](https://github.com/GIP-SmartMercial/xyna/wiki/Test-Factory)
